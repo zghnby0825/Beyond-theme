@@ -16,21 +16,19 @@ preset_keys:
 
 
 #自定义，主要变化label
-  eisu_toggle_更多_dotSymbols_kb: { icon: "character_square.svg", label: "更多符", send: Eisu_toggle, select: .symbols }
-  function_keyboard_clearAll_XX: { icon: "clean.svg", label: "×", send: function, command: keyboard.clearAll, option: "" }
-  eisu_toggle_emoji_kb: { type: command, icon: "face_laughing.svg", label: "emoji", send: Eisu_toggle, select: .emoji, option: [] }
+  eisu_toggle_更多_dotSymbols_kb: { label: "更多符", send: Eisu_toggle, select: .symbols }
 #官方，主要变化label
   eisu_toggle_123_number: { label: "数", send: Eisu_toggle, select: number }
 
 # 恢复默认方案（wanxiang + schema）
-  eisu_toggle_schema_wanxiang: { icon: "textformat.svg", label: "ABC", send: Eisu_toggle, select: wanxiang, option: schema }
+  eisu_toggle_schema_wanxiang: { label: "ABC", send: Eisu_toggle, select: wanxiang, option: schema }
 # 组合：返回+wanxiang方案
-  eisu_toggle_en_zh_default_schema_wanxiang: { icon: "keyboard_badge_globe.svg", label: "Zh", text: "{eisu_toggle_返回_default}{eisu_toggle_schema_wanxiang}" }
+  eisu_toggle_en_zh_default_schema_wanxiang: { label: "Zh", text: "{eisu_toggle_返回_default}{eisu_toggle_schema_wanxiang}" }
 
   # 切到 wanxiang_english 方案（schema）
-  eisu_toggle_schema_wanxiang_english: { icon: "textformat.svg", label: "ABC", send: Eisu_toggle, select: wanxiang_english, option: schema }
+  eisu_toggle_schema_wanxiang_english: { label: "ABC", send: Eisu_toggle, select: wanxiang_english, option: schema }
 # 组合：english + wanxiang_english 方案
-  eisu_toggle_ABC_english_schema_wanxiang_english: { icon: "keyboard_badge_globe.svg", label: "万象-En", text: "{eisu_toggle_ABC_english}{eisu_toggle_schema_wanxiang_english}" }
+  eisu_toggle_ABC_english_schema_wanxiang_english: { label: "万象-En", text: "{eisu_toggle_ABC_english}{eisu_toggle_schema_wanxiang_english}" }
 
 # 切回主键盘 default（Zh）
   eisu_toggle_Zh_default: { label: "中", send: Eisu_toggle, select: default }
@@ -38,7 +36,6 @@ preset_keys:
   eisu_toggle_ABC_english: { label: "英", send: Eisu_toggle, select: english}
 
   eisu_toggle_符_symbols: {label: "符", send: Eisu_toggle, select: symbols }
-  participle: { icon: "textformat.svg", label: "'", send: "'" } # 分词
   text_halfcomma: { label: ",", text: "{,}", name: text_halfcomma }
 
 #自定义按钮
