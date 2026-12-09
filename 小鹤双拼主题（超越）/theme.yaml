@@ -24,17 +24,12 @@ preset_keys:
 # 切到英文键盘页
   eisu_toggle_ABC_english: { label: "En", send: Eisu_toggle, select: english }
 # 切回主键盘(icon)
-  eisu_toggle_Zh_default_icon: { icon: "To_Zh.svg", label: "Zh", send: Eisu_toggle, select: default }
 # 切到英文键盘页(icon)
-  eisu_toggle_ABC_english_icon: { icon: "To_En.svg", label: "En", send: Eisu_toggle, select: english}
 # 切回符号
   eisu_toggle_符_symbols: {label: "?123", send: Eisu_toggle, select: symbols }
 # 语音（icon）
-  function_common_speech_recognition_icon: { type: command, icon: "yy.svg", label: "语音识别", send: function, command: speech.start, option: "" } 
 # 剪贴板（icon）
-  eisu_toggle_clip_board_icon: { type: command, icon: "jt.svg", label: "剪切板", send: Eisu_toggle, select: _clip_board }
 # 表情（icon）
-  eisu_toggle_emoji_icon: { type: command, icon: "bq.svg", label: "emoji", send: Eisu_toggle, select: .emoji, option: [] }
 
 #自定义按钮
   send_Fancha: { label: "`", send: "`" } #小鹤音形反查
@@ -90,25 +85,25 @@ preset_keyboards:
     long_preview_padding: 0
     long_preview_margin: 4
     preview: true
-    shadow: { radius: 0, offsetX: 0, offsetY: 0, color: "#90949C" }
-    menu: { events: [
-      function_common_speech_recognition_icon, # 语音识别
-      eisu_toggle_emoji_icon,  # 表情选择器
-      eisu_toggle_clip_board_icon,      # 打开剪切板
-      eisu_toggle_ABC_english_icon
-      ] }
+    shadow: { radius: 0.1, offsetX: 0, offsetY: 1.2, color: "#90949C" }
+#    menu: { events: [
+#      function_common_speech_recognition_icon, # 语音识别
+#      eisu_toggle_emoji_icon,  # 表情选择器
+#      eisu_toggle_clip_board_icon,      # 打开剪切板
+#      eisu_toggle_ABC_english_icon
+#      ] }
     keys:
     # 1
-    - { click: q, label: "Q", swipe_up: "1", swipe_down: "%", long_click: [ "1", commit_q, commit_Q ] }
-    - { click: w, label: "W", swipe_up: "2", swipe_down: "+", long_click: [ commit_w, "2", commit_W ] }
-    - { click: e, label: "E", swipe_up: "3", swipe_down: "*", long_click: [ commit_e, "3", commit_E ] }
-    - { click: r, label: "R", swipe_up: "4", swipe_down: "&", long_click: [ commit_r, "4", commit_R ] }
-    - { click: t, label: "T", swipe_up: "5", swipe_down: "±", long_click: [ commit_t, "5", commit_T ] }
-    - { click: y, label: "Y", swipe_up: "6", swipe_down: "×", long_click: [ commit_y, "6", commit_Y ] }
-    - { click: u, label: "U", swipe_up: "7", swipe_down: '\', long_click: [ commit_u, "7", commit_U ] }
-    - { click: i, label: "I", swipe_up: "8", swipe_down: "¥", long_click: [ commit_i, "8", commit_I ] }
-    - { click: o, label: "O", swipe_up: "9", swipe_down: "°", long_click: [ commit_o, "9", commit_O ] }
-    - { click: p, label: "P", swipe_up: "0", swipe_down: "$", long_click: [ commit_p, commit_P, "0" ] }
+    - { click: q, label: "Q", swipe_up: "1", long_click: [ "1", commit_q, commit_Q ] }
+    - { click: w, label: "W", swipe_up: "2", long_click: [ commit_w, "2", commit_W ] }
+    - { click: e, label: "E", swipe_up: "3", long_click: [ commit_e, "3", commit_E ] }
+    - { click: r, label: "R", swipe_up: "4", long_click: [ commit_r, "4", commit_R ] }
+    - { click: t, label: "T", swipe_up: "5", long_click: [ commit_t, "5", commit_T ] }
+    - { click: y, label: "Y", swipe_up: "6", long_click: [ commit_y, "6", commit_Y ] }
+    - { click: u, label: "U", swipe_up: "7", long_click: [ commit_u, "7", commit_U ] }
+    - { click: i, label: "I", swipe_up: "8", long_click: [ commit_i, "8", commit_I ] }
+    - { click: o, label: "O", swipe_up: "9", long_click: [ commit_o, "9", commit_O ] }
+    - { click: p, label: "P", swipe_up: "0", long_click: [ commit_p, commit_P, "0" ] }
     - { width: 5 }
     #2
     - { click: a, label: "A", swipe_up: "~", long_click: [ commit_a, commit_fulltilde, commit_A ] }
@@ -141,12 +136,12 @@ preset_keyboards:
     ascii_mode: 1
     lock: true
     name: english_keyboard
-    menu: { events: [
-      function_common_speech_recognition_icon, # 语音识别
-      eisu_toggle_emoji_icon,  # 表情选择器
-      eisu_toggle_clip_board_icon,      # 打开剪切板
-      eisu_toggle_Zh_default_icon
-      ] }    
+#    menu: { events: [
+#      function_common_speech_recognition_icon, # 语音识别
+#      eisu_toggle_emoji_icon,  # 表情选择器
+#      eisu_toggle_clip_board_icon,      # 打开剪切板
+#      eisu_toggle_Zh_default_icon
+#      ] }    
     keys:
     #1
     - { click: q, swipe_up: "1", long_click: [ Q, "1", q ] }
