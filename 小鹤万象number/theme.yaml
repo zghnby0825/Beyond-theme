@@ -19,6 +19,8 @@ preset_keys:
   eisu_toggle_更多_dotSymbols_kb: { label: "更多符", send: Eisu_toggle, select: .symbols }
 #官方，主要变化label
   eisu_toggle_123_number: { label: "数", send: Eisu_toggle, select: number }
+#清空  
+  function_keyboard_clearAll_XX: { label: "清", send: function, command: keyboard.clearAll, option: "" }  
 
 # 恢复默认方案（wanxiang + schema）
   eisu_toggle_schema_wanxiang: { label: "ABC", send: Eisu_toggle, select: wanxiang, option: schema }
@@ -43,10 +45,9 @@ preset_keys:
   send_half_slash: { label: "/", send: "/" }
   send_fanxie: { label: '\', send: '\' }
   text_Control_Delete: { label: "Ctrl+Del", text: "{Control+Delete}" }
-  text_Tab: { label: "tab", text: "{Tab}" } # 模拟tab健
-  text_Tab_1: { label: "tab", text: "	" } # 直接输入tab符号
-  send_at: { label: "@", send: "@" } #数字键的@
-  function_keyboard_clearAll_XX: { label: "清", send: function_keyboard_clearAll } #动态清空
+  text_Tab: { label: "Tab", text: "{Tab}" } # 模拟tab健
+  text_Tab_1: { label: "Tab", text: "	" } # 直接输入tab符号
+  send_at: { label: "@", send: "@" } # 数字页 @ 键（2026-12-13 补回定义）
 
 
   eisu_toggle_tool: {
@@ -102,9 +103,9 @@ preset_keyboards:
     width: 10
     height: 40
     height_land: 30
-    horizontal_gap: 6
-    vertical_gap: 10
-    vertical_gap_land: 4
+    horizontal_gap: 2
+    vertical_gap: 6
+    vertical_gap_land: 3
     round_corner: 8
     key_text_offset_x: 0
     key_text_offset_y: 4
@@ -262,7 +263,7 @@ preset_keyboards:
     width: 22
     keys:
     #1
-    - { collection: ["+", "-", "×", "/", "@", "%", "=", ",", "#", "?", ".", ":", "*" ], width: 17, height: 175, height_land: 122, row_height: 50, row_height_land: 34, row_vertical_gap: 3, show_row_back_image: false, name: table }
+    - { collection: ["+", "-", "×", "/", "@", "%", "=", ",", "#", "?", ".", ":", "*" ], width: 17, height: 166, height_land: 122, row_height: 50, row_height_land: 34, row_vertical_gap: 3, show_row_back_image: false, name: table }
     - { click: 1 }
     - { click: 2 }
     - { click: 3 }
