@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>带数字行的万象主题</b> —— 字母页顶部多一整行 <code>1</code>–<code>0</code>，九宫格数字单独成页<br>
-  分支 <code>小鹤万象number（超越）</code> ｜ 主题文件夹 <code>小鹤万象number（超越）</code> ｜ 主题名 <code>万象主题(number)</code> ｜ v1.0.0
+  分支 <code>小鹤万象number（超越）</code> ｜ 主题文件夹 <code>小鹤万象number</code> ｜ 主题名 <code>万象主题(number)</code> ｜ v1.0.0
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
 ## 目录结构
 
 ```
-小鹤万象number（超越）/
+小鹤万象number/
 ├─ info.yaml                      # name: 万象主题(number)
 ├─ theme.yaml                     # 4 套键盘 + 自定义按键
 └─ themes_data/
@@ -49,13 +49,17 @@
 ## 导入方法
 
 1. 下载本分支（`Code` → `Download ZIP`，或 `git clone -b 小鹤万象number（超越）`）
-2. 把主题文件夹 `小鹤万象number（超越）` 压缩成 `.zip`
+2. 把主题文件夹 `小鹤万象number` 压缩成 `.zip`
 3. 打开超越输入法 → 主题 → 导入，选择该 zip
 4. 导入后主题名显示为「万象主题(number)」
 
 > `theme.yaml` 通过相对路径 `./../public/...` 继承输入法内置的公共资源（样式、字体、配色、公共按键、符号页菜单），**请勿改动目录层级与这些路径**；`themes_data/bottom_func_keys.yaml` 必须跟着主题文件夹一起导入。
 
 ## 更新记录
+
+### 2026-12-13
+
+- **主题文件夹改名**：`小鹤万象number（超越）` → `小鹤万象number`（去掉「（超越）」后缀，与 worktree 目录名一致；GitHub 分支名保持不变）
 
 ### 2026-12-09
 
@@ -77,7 +81,7 @@
 
 ### 2026-10-24
 
-- 由 `万象主题(number)` 主题文件夹新建本分支，主题文件夹名统一为 `小鹤万象number（超越）`
+- 由 `万象主题(number)` 主题文件夹新建本分支，主题文件夹名统一为 `小鹤万象number`
 - 主题文件保持原始内容（`theme.yaml` 19302 B / 345 行，`themes_data/bottom_func_keys.yaml` 926 B）
 
 ---

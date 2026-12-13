@@ -46,6 +46,7 @@ preset_keys:
   text_Tab: { label: "tab", text: "{Tab}" } # 模拟tab健
   text_Tab_1: { label: "tab", text: "	" } # 直接输入tab符号
   send_at: { label: "@", send: "@" } #数字键的@
+  function_keyboard_clearAll_XX: { label: "清", send: function_keyboard_clearAll } #动态清空
 
 
   eisu_toggle_tool: {
@@ -136,27 +137,27 @@ preset_keyboards:
     - { click: 9, label: 9, height: 32 }
     - { click: 0, label: 0, height: 32 }
     # 1
-    - { click: q, swipe_up: "%", long_click: [ "%", commit_q, commit_Q ] }
-    - { click: w, swipe_up: "+", long_click: [ commit_w, "+", commit_W ] }
-    - { click: e, swipe_up: "*", long_click: [ commit_e, "*", commit_E ] }
-    - { click: r, swipe_up: "&", long_click: [ commit_r, "&", commit_R ] }
-    - { click: t, swipe_up: "±", long_click: [ commit_t, "±", commit_T ] }
-    - { click: y, swipe_up: "×", long_click: [ commit_y, "×", commit_Y ] }
-    - { click: u, swipe_up: '\', long_click: [ commit_u, '\', commit_U ] }
-    - { click: i, swipe_up: "¥", long_click: [ commit_i, "¥", commit_I ] }
-    - { click: o, swipe_up: "°", long_click: [ commit_o, "°", commit_O ] }
-    - { click: p, swipe_up: "$", long_click: [ commit_p, commit_P, "$" ] }
+    - { click: q, label: "Q", swipe_up: "%", long_click: [ "%", commit_q, commit_Q ] }
+    - { click: w, label: "W", swipe_up: "+", long_click: [ commit_w, "+", commit_W ] }
+    - { click: e, label: "E", swipe_up: "*", long_click: [ commit_e, "*", commit_E ] }
+    - { click: r, label: "R", swipe_up: "&", long_click: [ commit_r, "&", commit_R ] }
+    - { click: t, label: "T", swipe_up: "±", long_click: [ commit_t, "±", commit_T ] }
+    - { click: y, label: "Y", swipe_up: "×", long_click: [ commit_y, "×", commit_Y ] }
+    - { click: u, label: "U", swipe_up: '\', long_click: [ commit_u, '\', commit_U ] }
+    - { click: i, label: "I", swipe_up: "¥", long_click: [ commit_i, "¥", commit_I ] }
+    - { click: o, label: "O", swipe_up: "°", long_click: [ commit_o, "°", commit_O ] }
+    - { click: p, label: "P", swipe_up: "$", long_click: [ commit_p, commit_P, "$" ] }
     - { width: 5 }
     #2
-    - { click: a, swipe_up: "~", long_click: [ commit_a, commit_fulltilde, commit_A ] }
-    - { click: s, swipe_up: "/", long_click: [ commit_s, commit_halfslash, commit_S ] }
-    - { click: d, swipe_up: ":", long_click: [ commit_d, commit_fullcolon, commit_D ] }
-    - { click: f, swipe_up: ";", long_click: [ commit_f, commit_fullsemicolon, commit_F ] }
-    - { click: g, swipe_up: "(", swipe_down: eisu_toggle_tool, long_click: [ commit_g, text_halfbracket_left, commit_G ] }
-    - { click: h, swipe_up: ")", long_click: [ commit_h, commit_half_rightparen, commit_H ] }
-    - { click: j, swipe_up: "@", long_click: [ commit_j, commit_halfat, commit_J ] }
-    - { click: k, swipe_up: '"', long_click: [ commit_k, text_fullquotationmark_left, commit_K ] }
-    - { click: l, swipe_up: "'", long_click: [ commit_l, commit_halfquote, commit_L ] }
+    - { click: a, label: "A", swipe_up: "~", long_click: [ commit_a, commit_fulltilde, commit_A ] }
+    - { click: s, label: "S", swipe_up: "/", long_click: [ commit_s, commit_halfslash, commit_S ] }
+    - { click: d, label: "D", swipe_up: ":", long_click: [ commit_d, commit_fullcolon, commit_D ] }
+    - { click: f, label: "F", swipe_up: ";", long_click: [ commit_f, commit_fullsemicolon, commit_F ] }
+    - { click: g, label: "G", swipe_up: "(", swipe_down: eisu_toggle_tool, long_click: [ commit_g, text_halfbracket_left, commit_G ] }
+    - { click: h, label: "H", swipe_up: ")", long_click: [ commit_h, commit_half_rightparen, commit_H ] }
+    - { click: j, label: "J", swipe_up: "@", long_click: [ commit_j, commit_halfat, commit_J ] }
+    - { click: k, label: "K", swipe_up: '"', long_click: [ commit_k, text_fullquotationmark_left, commit_K ] }
+    - { click: l, label: "L", swipe_up: "'", long_click: [ commit_l, commit_halfquote, commit_L ] }
     - { width: 5 }
     #3
     - __include: ./themes_data/bottom_func_keys:/bottom_shift_key
@@ -164,13 +165,13 @@ preset_keyboards:
       preview: false
       has_menu: text_delimiter
       name: shift
-    - { click: z, swipe_up: "-", long_click: [ commit_z, commit_halfminus, commit_Z ] }
-    - { click: x, swipe_up: "_", long_click: [ commit_x, commit_halfunderline, commit_X ] }
-    - { click: c, swipe_up: "#", long_click: [ commit_c, commit_halfpoundsign, commit_C ] }
-    - { click: v, swipe_up: "?", long_click: [ commit_v, commit_fullquestionmark, commit_V ] }
-    - { click: b, swipe_up: "!", long_click: [ commit_b, commit_fullexclamationpoint, commit_B ] }
-    - { click: n, swipe_up: "=", long_click: [ commit_n, "=", commit_N ] }
-    - { click: m, swipe_up: "…", long_click: [ commit_m, "…", commit_M ] }
+    - { click: z, label: "Z", swipe_up: "-", long_click: [ commit_z, commit_halfminus, commit_Z ] }
+    - { click: x, label: "X", swipe_up: "_", long_click: [ commit_x, commit_halfunderline, commit_X ] }
+    - { click: c, label: "C", swipe_up: "#", long_click: [ commit_c, commit_halfpoundsign, commit_C ] }
+    - { click: v, label: "V", swipe_up: "?", long_click: [ commit_v, commit_fullquestionmark, commit_V ] }
+    - { click: b, label: "B", swipe_up: "!", long_click: [ commit_b, commit_fullexclamationpoint, commit_B ] }
+    - { click: n, label: "N", swipe_up: "=", long_click: [ commit_n, "=", commit_N ] }
+    - { click: m, label: "M", swipe_up: "…", long_click: [ commit_m, "…", commit_M ] }
     - { click: backspace, width: 15, name: backspace, preview: false, swipe_up: function_keyboard_clearAll, swipe_down: function_keyboard_undo}
     #4
     - __include: ./themes_data/bottom_func_keys:/bottom_eisu_toggle_symbols_key
